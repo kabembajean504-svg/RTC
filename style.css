@@ -1,0 +1,248 @@
+
+*
+{
+     margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+   
+}
+
+.contener{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav{
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+nav .logo{
+    width: 120px;
+
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin-left: 40px;
+
+
+}
+nav ul li a{
+    text-decoration: none;
+    color:red;
+    font-size: 16px;
+}
+.accueil{
+    text-align: center;
+}
+
+.accueil h1{
+    font-size: 80px;
+    color:red;
+    font-weight: 600;
+}
+.video{
+    
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: -1;
+    background-size: cover;
+    
+    
+}
+.banniere{
+    position: relative;
+    width: 100%;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    background-size: cover;
+}
+.banniere .contenu{
+    max-width: 70%;
+    text-align: center;
+}
+.banniere .contenu h2{
+    color: red;
+    font-size: 3em;
+    text-transform: capitalize;
+
+}
+.contenu p:nth-child(2){
+    
+    color: #111;
+    font-size: 1.2em;
+}
+.titre-texte{
+    color: #000;
+    font-size: 2em;
+    font-weight: 300px;
+    text-transform: capitalize;
+}
+.titre-texte span{
+    color: #fb911f;
+    font-size: 1.5em;
+    font-weight: 700px;
+
+}
+
+.titre{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.menu .contenu{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    
+
+}
+.menu .contenu .box{
+    width: 250px;
+    margin: 20px;
+    border: 20px solid #fff;
+    box-shadow: 20px 15px 35px rgba (0,0,0, 0.8);
+
+}
+.menu .contenu .box .inbox{
+    position: relative;
+    width: 100%;
+    height: 300px;
+
+}
+.menu .contenu .box .inbox video{
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 160%;
+    height: 300px;
+    object-fit: cover;
+}
+.menu .contenu .box .text{
+    text-align: center;
+    font-weight: 300px;
+    color: #111;
+}
+.menu .contenu .box .text h3{
+    font-weight: 400;
+}
+.btn1{
+    font-size: 1em;
+    color: #fff;
+    background: #fb911f;
+    padding: 10px  20px;
+    display: inline-block;
+    margin-top: 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    margin-left: 10px;
+}
+
+
+.reseau{
+      
+    
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.reseau .logo{
+    width: 120px;
+
+}
+.expert .contenu{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     margin-top: 40px;
+}
+.expert .contenu .box h3{
+    color: #fb911f;
+    font-weight: 400;
+    text-align: center;
+}
+.copyright{
+     padding: 20px 40px;
+    border-top: 2px solid rgba(0, 0, 0, 0.1);
+    background: rgba(228, 222, 222,0);
+    text-align: center;
+
+}
+.copyright p:nth-child(1){
+    color: #333;
+}
+
+.copyright a{
+    color: #fb911f;
+    text-decoration: none;
+    font-weight: 600;
+    font-style: italic;
+}
+@media (max-width:991px){
+.header.header.sticky{
+    padding: 10px  20px;
+}
+
+
+}
+.header.navbar li{
+    margin-left: 0px;
+}
+.header.navbar li a{
+    text-decoration: none;
+    color: #111;
+    font-size: 1.6em;
+    font-weight: 300;
+}
+@media(max-wight :480px)
+{
+    .navbar{
+    display: none;
+}
+    .banniere .contenu h2{
+        font-size: 2.2em;
+        color: #fff;
+
+    }
+    .titre-text{
+        color: #000;
+        font-size: 2rem;
+        font-weight: 300;
+        text-transform: capitalize;
+
+    }
+    .temoignage h2
+    {
+        font-size: 1.1em;
+
+    }
+    .temoignage{
+        text-align: center;
+        
+    }
+}
+
